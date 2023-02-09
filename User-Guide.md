@@ -5,18 +5,22 @@ This user guide assumes some very basic knowledge of Blender, mostly how to use 
 Should you need it, the Blender Foundation provides a [Blender Fundamentals course](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6) . I recommend watching the first four videos in the playlist. DOMUS is intended to function as a sort of "digital lego", with users only needing to fit pieces into place. It will also be useful to familiarize yourself with the transform and scale tools in the tools bar, as precise numerical scaling and transforming is often the best approach for constructing buildings. 
 
 The most important shortcuts you will need to know are: 
+
 <img width="114" alt="DOMUS_user_guide5" src="https://user-images.githubusercontent.com/72935654/217952903-a792473e-7962-41fd-9587-f49ab50730bc.png">
 <img width="365" alt="DOMUS_user_guide1" src="https://user-images.githubusercontent.com/72935654/217952926-ef42799e-366d-49a3-add5-0f0434f98cef.png">
 
 ## Basic Building Blocks
 The default wall sections (the blocks with no windows) provided in DOMUS are scaled to 9x1.84x10 feet. This number was loosely determined through observation from visits to Pompeii and Ostia Antica. The rest of the shapes vary in dimensions, but most of the blocks maintain an X width of 9 feet. This is what will most often be changed, as you can use a single block to represent a larger piece of wall. 
+
 <img width="1076" alt="2 8 23_Update_1" src="https://user-images.githubusercontent.com/72935654/217952957-219d84a2-e30f-4733-93a6-a75fd9d5bb5c.png">
 
 When moving the blocks, you can use the Snapping settings to align the blocks together. Testing has shown that these settings work best (if you don't know what any of this means, just copy the image). 
 Transform Orientation: Global, Transform Pivot Point: Bounding Box, Snap: On (Blue), Snap to: Closest Edge OR Increment (try both and see which one you prefer).
+
 <img width="191" alt="DOMUS_user_guide3" src="https://user-images.githubusercontent.com/72935654/217953009-506afd83-fef4-4b3a-9387-926304a4fdb4.png">
 
 You can use the floorplan of a house to recreate it. To import an "empty" image, you can user Shift + A, Image, Reference, and select an image file from your computer. 
+
 <img width="671" alt="DOMUS_user_guide4" src="https://user-images.githubusercontent.com/72935654/217953033-ac8cd863-7fa7-4e0d-81e6-411abfe45c36.png">
 
 If you need heights and references, you can import 3D models from Google maps using this process: [[VisArch Supplement_Google Earth to Blender]]. You can also just manually observe architectural features using Google Street view. 
@@ -27,7 +31,9 @@ There is an expanding selection of architectural features and Roman designs, wit
 
 ## Textures
 Each block has a series of up to three texture nodes. The "outside" blocks have nodes for controlling the color of the exterior trim (red by default), the color of the plastered wall, and the color of the brick or wooden trims. You can change the texture each node by selecting the dropdown menu (circled in red). To see what each texture looks like, an array of spheres has been provided with each of the current textures (see above image). These spheres are also named after the texture to assist with your selection. Each piece has been individually UV-unwrapped, although you can make modifications by manually [UV Unwrapping](https://www.youtube.com/watch?v=Y7M-B6xnaEM&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=19) the pieces (no recommended for inexperienced Blender users. 
+
 <img width="336" alt="DOMUS_user_guide2" src="https://user-images.githubusercontent.com/72935654/217953082-e606b513-175b-467e-a614-dc98994ac5f4.png">
 
 For those looking to set up their own textures, I recommend [Ambient CG](ambientcg.com/) and [Poly Haven](https://polyhaven.com) to source your textures, or you can set up textures using a map like this. All of the textures within the pack were sourced from the aforementioned sources, and are covered under a CC0 License.  Custom texturing is not currently within the skillset of the modeling team. 
+
 <img width="1163" alt="DOMUS_user_guide7" src="https://user-images.githubusercontent.com/72935654/217953102-f93641ce-830d-4ffd-8616-97c013eb4d16.png">
