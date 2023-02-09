@@ -13,9 +13,8 @@ The default wall sections (the blocks with no windows) provided in DOMUS are sca
 <img width="1076" alt="2 8 23_Update_1" src="https://user-images.githubusercontent.com/72935654/217952957-219d84a2-e30f-4733-93a6-a75fd9d5bb5c.png">
 
 When moving the blocks, you can use the Snapping settings to align the blocks together. Testing has shown that these settings work best (if you don't know what any of this means, just copy the image). 
-Transform Orientation: Global, Transform Pivot Point: Bounding Box, Snap: On (Blue), Snap to: Closest Edge OR Increment (try both and see which one you pre
+Transform Orientation: Global, Transform Pivot Point: Bounding Box, Snap: On (Blue), Snap to: Closest Edge OR Increment (try both and see which one you prefer).
 <img width="191" alt="DOMUS_user_guide3" src="https://user-images.githubusercontent.com/72935654/217953009-506afd83-fef4-4b3a-9387-926304a4fdb4.png">
-fer).
 
 You can use the floorplan of a house to recreate it. To import an "empty" image, you can user Shift + A, Image, Reference, and select an image file from your computer. 
 <img width="671" alt="DOMUS_user_guide4" src="https://user-images.githubusercontent.com/72935654/217953033-ac8cd863-7fa7-4e0d-81e6-411abfe45c36.png">
