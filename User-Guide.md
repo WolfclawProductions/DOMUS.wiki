@@ -19,7 +19,7 @@ Transform Orientation: Global, Transform Pivot Point: Bounding Box, Snap: On (Bl
 
 <img width="191" alt="DOMUS_user_guide3" src="https://user-images.githubusercontent.com/72935654/217953009-506afd83-fef4-4b3a-9387-926304a4fdb4.png">
 
-You can use the floorplan of a house to recreate it. To import an "empty" image, you can user Shift + A, Image, Reference, and select an image file from your computer. 
+You can use the floorplan of a house to recreate it. Sites such as [Ostia Antica](https://www.ostia-antica.org/map/plan4.htm) occasionally provide the street and floorplans of their sites in an easily accessible form, and for sites like Pompeii many floor plans can be found on [Wikipedia Image Commons](https://commons.wikimedia.org/wiki/Category:Plans_of_ancient_Roman_houses_in_Pompeii). You can also just manually observe architectural features using Google Street view. To import an "empty" image, you can user Shift + A, Image, Reference, and select an image file from your computer. 
 
 <img width="671" alt="DOMUS_user_guide4" src="https://user-images.githubusercontent.com/72935654/217953033-ac8cd863-7fa7-4e0d-81e6-411abfe45c36.png">
 
@@ -37,6 +37,11 @@ Imbrex and Tegula rooftops were created based on a simple system of interlocking
 The array modifier can be tricky to align and getting rooves properly aligned will likely be the biggest challenge for new blender users using this pack. Also provided is a block with an array modifier. The default block is exactly one foot high, therefore each time the array count is increased (on the default settings provided), the wall gets higher by a foot each time. Also included are UV offset settings, making sure that the textures do not "tile".
 
 <img width="707" alt="DOMUS_user_guide8" src="https://user-images.githubusercontent.com/72935654/218142515-b5958ff9-d8cb-4624-addc-d843b8c9241b.png">
+
+## Columns
+ Finally, the system currently comes with a Doric/Tuscan style (just remove the base for a Tuscan style), an Ionic/Scrolled style, and my best attempt to sculpt a Corinthian style. There are three body types: Column flat, Column fluted, and square carved. Each column body can be used with either cap. The bodies have an array modifier should extra sections be needed. Just move the cap section up with the increased length. Note: Once you have placed a column is is recommended that you apply all modifiers and join the column into a single object. More column styles to come. 
+ 
+<img width="965" alt="DOMUS_user_guide9" src="https://user-images.githubusercontent.com/72935654/218146434-2418989c-fd92-413f-8ed6-5ea507d6427c.png">
 
 ## Textures
 Each block has a series of up to three texture nodes. The "outside" blocks have nodes for controlling the color of the exterior trim (red by default), the color of the plastered wall, and the color of the brick or wooden trims. You can change the texture each node by selecting the dropdown menu (circled in red). To see what each texture looks like, an array of spheres has been provided with each of the current textures (see above image). These spheres are also named after the texture to assist with your selection. Each piece has been individually UV-unwrapped, although you can make modifications by manually [UV Unwrapping](https://www.youtube.com/watch?v=Y7M-B6xnaEM&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=19) the pieces (no recommended for inexperienced Blender users. 
