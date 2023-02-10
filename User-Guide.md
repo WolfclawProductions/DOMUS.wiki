@@ -28,6 +28,15 @@ If you need heights and references, you can import 3D models from Google maps us
 <img width="850" alt="DOMUS_user_guide6" src="https://user-images.githubusercontent.com/72935654/217953048-7ff2cde5-0563-4dc7-a525-87ca443755f5.png">
 
 There is an expanding selection of architectural features and Roman designs, with continuous research and modeling being done to expand the pack. 
+## Array Blocks and Roof Tiles
+Imbrex and Tegula rooftops were created based on a simple system of interlocking pieces, which can be assembled in a variety of ways. The basic line of Four Imbrex, Four Tegular has had an array modifier applied, allowing for it to be extended by any amount of rows. The values of the array modifier can be tweaked to change the offset of tile rows (see render below).  I have also provided angled sections, set to be updated with less clipping at a later time. Individual tiles have also been provided for experiments and gap filling. 
+
+<img width="1057" alt="DOMUS_Phase1_Rooves" src="https://user-images.githubusercontent.com/72935654/218142593-7baa598e-c3ef-44dc-b8f9-5d720d37eca0.png">
+
+
+The array modifier can be tricky to align and getting rooves properly aligned will likely be the biggest challenge for new blender users using this pack. Also provided is a block with an array modifier. The default block is exactly one foot high, therefore each time the array count is increased (on the default settings provided), the wall gets higher by a foot each time. Also included are UV offset settings, making sure that the textures do not "tile".
+
+<img width="707" alt="DOMUS_user_guide8" src="https://user-images.githubusercontent.com/72935654/218142515-b5958ff9-d8cb-4624-addc-d843b8c9241b.png">
 
 ## Textures
 Each block has a series of up to three texture nodes. The "outside" blocks have nodes for controlling the color of the exterior trim (red by default), the color of the plastered wall, and the color of the brick or wooden trims. You can change the texture each node by selecting the dropdown menu (circled in red). To see what each texture looks like, an array of spheres has been provided with each of the current textures (see above image). These spheres are also named after the texture to assist with your selection. Each piece has been individually UV-unwrapped, although you can make modifications by manually [UV Unwrapping](https://www.youtube.com/watch?v=Y7M-B6xnaEM&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=19) the pieces (no recommended for inexperienced Blender users. 
